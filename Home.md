@@ -1,24 +1,24 @@
 > This guide is for publishers who want to monetize an Android app with Yumi Mobile Ads SDK. 
-## [Get Started](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/GetStarted)
-- [Prerequisites](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/GetStarted#Prerequisites)
+## [Get Started](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/GetStarted)
+- [Prerequisites](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/GetStarted#Prerequisites)
 
-## [Import the Yumi SDK](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/ImportTheYumiSDK)
-- [Android Studio](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/ImportTheYumiSDK#Android-Studio)
-- [Eclipse](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/ImportTheYumiSDK#Eclipse)
-- [Proguard](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/ImportTheYumiSDK#Proguard)
+## [Import the Yumi SDK](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/ImportTheYumiSDK)
+- [Android Studio](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/ImportTheYumiSDK#Android-Studio)
+- [Eclipse](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/ImportTheYumiSDK#Eclipse)
+- [Proguard](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/ImportTheYumiSDK#Proguard)
 ## Ad Formats
-- [Banner](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Banner)
-- [Interstitial](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Interstitial)
-- [Rewarded Video](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/RewardedVideo)
-- [Native](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Native)
-- [Splash](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Splash)
+- [Banner](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Banner)
+- [Interstitial](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Interstitial)
+- [Rewarded Video](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/RewardedVideo)
+- [Native](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Native)
+- [Splash](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Splash)
 
-## [GDPR](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/GDPR)
+## [GDPR](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/GDPR)
 
-## [Tools and Debugging](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Debugging)
-- [Mediation Test Suite](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Debugging#Mediation-Test-Suite)
-- [Test ID](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Debugging#Test-ID)
-- [Q&A](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/en/Debugging#QA)
+## [Tools and Debugging](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Debugging)
+- [Mediation Test Suite](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Debugging#Mediation-Test-Suite)
+- [Test ID](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Debugging#Test-ID)
+- [Q&A](https://github.com/yumimobi/YumiMediationSDKDemo-Android/wiki/Debugging#QA)
 
 ---
 
