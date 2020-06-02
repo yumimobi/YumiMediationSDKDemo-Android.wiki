@@ -57,7 +57,7 @@ dependencies {
     implementation 'com.yumimobi.ads.mediation:unity:4.6.0'
     implementation 'com.yumimobi.ads.mediation:pubnative:4.6.0'
 
-    //The latest Google Mobile Ads SDK uses Jetpack libraries，please migrate project to Androidx,see platform adapter
+    //The latest admob,inmobi,vungle,mintegral Mobile Ads SDK uses Jetpack libraries，please migrate project to Androidx,see platform adapter
     implementation 'com.yumimobi.ads.mediation:admob:4.6.0'
     implementation 'com.yumimobi.ads.mediation:inmobi:4.6.0'
     implementation 'com.yumimobi.ads.mediation:vungle:4.6.0'
