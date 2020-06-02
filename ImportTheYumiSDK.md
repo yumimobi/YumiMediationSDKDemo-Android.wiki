@@ -38,34 +38,36 @@ add YumiMediationSDK and other adapters dependencies.
 ```groovy
 dependencies {
     // YumiMediationSDK main package
-    implementation 'com.yumimobi.ads:mediation:4.5.1'
+    implementation 'com.yumimobi.ads:mediation:4.6.0'
 
     // YumiMediationSDK adapters, each adapter is one third party sdk.
-    implementation 'com.yumimobi.ads.mediation:atmosplay:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:adcolony:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:admob:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:applovin:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:baidu:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:bytedance:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:chartboost:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:facebook:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:gdt:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:inmobi:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:inneractive:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:ironsource:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:ksyun:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:mintegral:4.5.1'
+    implementation 'com.yumimobi.ads.mediation:atmosplay:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:adcolony:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:applovin:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:baidu:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:bytedance:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:chartboost:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:facebook:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:gdt:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:inneractive:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:ironsource:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:ksyun:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:oneway:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:tapjoy:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:unity:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:pubnative:4.6.0'
+
+    //The latest Google Mobile Ads SDK uses Jetpack libraries，please migrate project to Androidx,see platform adapter
+    implementation 'com.yumimobi.ads.mediation:admob:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:inmobi:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:vungle:4.6.0'
+    implementation 'com.yumimobi.ads.mediation:mintegral:4.6.0'
     // If you publish an app in China, you can use mintegral-china sdk
-    // compile 'com.yumimobi.ads.mediation:mintegral-china:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:oneway:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:tapjoy:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:unity:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:vungle:4.5.1'
-    implementation 'com.yumimobi.ads.mediation:pubnative:4.5.1'
+    // compile 'com.yumimobi.ads.mediation:mintegral-china:4.6.0'
 ｝
 ```
 
-> Platform adapter, [Click here](https://github.com/yumimobi/YumiMediationSDKDemo-Android-wiki/blob/master/docs/YumiMediationSDK%20-%20Mediation%20List(en)%20.md) 
+> Platform adapter, [Click here](https://github.com/yumimobi/YumiMediationSDKDemo-Android/blob/master/docs/YumiMediationSDK%20-%20Mediation%20List(en)%20.md) 
 
 Optional permission.
 
@@ -171,7 +173,7 @@ If your project turn on minifyEnabled, add the following to the proguard file.
 -keepattributes Exceptions,InnerClasses,Signature,Deprecated,SourceFile,LineNumberTable,*Annotation*,Synthetic,EnclosingMethod
 -keep class com.yumi.android.sdk.ads.** { *;}
 ```
-<b>Important：</b>If you integrated three-party advertising platforms, please set up a three-party platform Proguard configuration according to the three-party platform documentation we provide.[Click here](https://github.com/yumimobi/YumiMediationSDKDemo-Android-wiki/blob/master/docs/YumiMediationSDK%20-%20Mediation%20List(en)%20.md) 
+<b>Important：</b>If you integrated three-party advertising platforms, please set up a three-party platform Proguard configuration according to the three-party platform documentation we provide.[Click here](https://github.com/yumimobi/YumiMediationSDKDemo-Android/blob/master/docs/YumiMediationSDK%20-%20Mediation%20List(en)%20.md) 
 
 
 [GetDemo](https://github.com/yumimobi/YumiMediationSDKDemo-Android)
