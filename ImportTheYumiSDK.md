@@ -88,7 +88,7 @@ Optional permission.
 
 Add library file to libs.
 
->[SDK Download](https://github.com/yumimobi/YumiMediationSDKDemo-Android-wiki/blob/master/docs/YumiMediationSDK%20for%20Android%20Download%20Page.md)
+>[SDK Download](https://github.com/yumimobi/YumiMediationSDKDemo-Android/blob/master/docs/YumiMediationSDK%20for%20Android%20Download%20Page.md)
 
 All lib files are placed in ..\YumiMobi_SDK_AndroidEclipse_Example\lib in the SDK:
 
